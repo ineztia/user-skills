@@ -49,6 +49,7 @@ AI Agent 技能集合，遵循 [Agent Skills](https://agentskills.io/specificati
 
 | 技能 | 说明 |
 |------|------|
+| `z-align-first` | 先对齐再动手：复述目标/卡点/路径、单列猜测，确认后才执行 |
 | `z-task-run` | 通用任务执行与目录管理 |
 | `z-agent-arena` | 并行竞技场，多子代理竞演、对比后合成综合最优结果 |
 | `z-backup` | 文件/目录备份，只增不减 |
