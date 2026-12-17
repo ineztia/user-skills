@@ -24,6 +24,7 @@ AI Agent 技能集合，遵循 [Agent Skills](https://agentskills.io/specificati
 | `z-mind-guide` | 认知导师，苏格拉底式提问引导深度思考 |
 | `z-zen-awaken` | 大师点醒，极简箴言 |
 | `z-leader-talk` | 格局领导谈话术 |
+| `z-true-see` | 降维见真，破除自述中的妄念、点破真实需求并给出指引 |
 | `z-idea-grill` | 结构化拷问计划或决定 |
 | `z-johari-ask` | 四象限沟通法（乔哈里窗） |
 
@@ -33,6 +34,7 @@ AI Agent 技能集合，遵循 [Agent Skills](https://agentskills.io/specificati
 |------|------|
 | `z-spec-wording` | 技术文档措辞校准，收敛到工程规范语域 |
 | `z-minimal` | 对事情做减法：极简、干净，减到尽头即是本质 |
+| `z-anti-ai` | 反 AI 模式：去掉固定套路，走直线逻辑 |
 
 ### 分析与诊断
 
