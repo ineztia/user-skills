@@ -58,7 +58,7 @@ AI Agent 技能集合，遵循 [Agent Skills](https://agentskills.io/specificati
 
 ## 使用
 
-Windows 运行 `deploy-skills.bat`，将所有 `z-*` 技能部署到 Qoder、CodeBuddy、OpenCode、Trae、Pi、WorkBuddy 的 skills 目录（与 git 无关，不涉及 pull/push）。
+Windows 运行 `deploy-skills.bat`，将所有 `z-*` 技能部署到 Qoder、CodeBuddy、OpenCode、Trae、Pi、WorkBuddy、Codex 的 skills 目录（与 git 无关，不涉及 pull/push）。其中 Codex 部署到用户级目录 `~/.agents/skills`（Codex 现行推荐路径；旧路径 `~/.codex/skills` 已弃用，不要使用，以免同名技能重复出现）。在 Codex 中通过 `$z-xxx` 或 `/skills` 调用技能。
 
 脚本会在每个目标的 skills 目录下维护部署清单 `.deployed-skills.json`：只有清单内、且源中已不存在的 `z-*` 项才会被清理；目标目录中其他途径安装的技能（含 `z-*` 命名者）一律保留不动，无清单时不做任何清理。
 

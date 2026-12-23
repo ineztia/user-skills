@@ -67,6 +67,7 @@ $Targets = [ordered]@{
     'Trae'      = Join-Path $env:USERPROFILE '.trae-cn\skills'
     'Pi'        = Join-Path $env:USERPROFILE '.pi\agent\skills'
     'WorkBuddy' = Join-Path $env:USERPROFILE '.workbuddy\skills'
+    'Codex'     = Join-Path $env:USERPROFILE '.agents\skills'
 }
 # ===================================================
 
@@ -527,7 +528,7 @@ try {
     # 清理 30 天前的旧日志
     @(Get-ChildItem -LiteralPath $logDir -Filter 'deploy-*.log' -File -ErrorAction SilentlyContinue) |
         Where-Object { $_.LastWriteTime -lt (Get-Date).AddDays(-30) } |
-        Remove-Item -Force -ErrorAction SilentlyContinue
+        ForEach-Object { Remove-Item -LiteralPath $_.FullName -Force -ErrorAction SilentlyContinue }
 
     Write-Log ""
     Write-Log "============================================================" -Color Cyan

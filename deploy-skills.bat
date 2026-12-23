@@ -4,7 +4,7 @@ REM  User Skills Deploy - launcher
 REM  Actual logic lives in deploy-skills.ps1; this file only
 REM  invokes it with execution policy bypassed.
 REM
-REM  Target skills dirs (Qoder / CodeBuddy / OpenCode / Trae / Pi / WorkBuddy)
+REM  Target skills dirs (Qoder / CodeBuddy / OpenCode / Trae / Pi / WorkBuddy / Codex)
 REM  are configured in the $Targets table at the top of deploy-skills.ps1.
 REM
 REM  Optional args (passed through to the ps1):
